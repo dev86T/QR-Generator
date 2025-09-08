@@ -1,0 +1,6 @@
+@QR_Code_Generator_HostAddress = http://localhost:5112
+
+GET {{QR_Code_Generator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

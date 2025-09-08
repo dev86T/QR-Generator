@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\defau\\source\\repos\\QRGenerator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B839425E-9D47-4CB7-B6BB-B32090A1DB75}|Frontend\\Frontend.csproj|c:\\users\\defau\\source\\repos\\qrgenerator\\frontend\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B839425E-9D47-4CB7-B6BB-B32090A1DB75}|Frontend\\Frontend.csproj|solutionrelative:frontend\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B839425E-9D47-4CB7-B6BB-B32090A1DB75}|Frontend\\Frontend.csproj|C:\\Users\\defau\\source\\repos\\QRGenerator\\frontend\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B839425E-9D47-4CB7-B6BB-B32090A1DB75}|Frontend\\Frontend.csproj|solutionrelative:frontend\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B839425E-9D47-4CB7-B6BB-B32090A1DB75}|Frontend\\Frontend.csproj|c:\\users\\defau\\source\\repos\\qrgenerator\\frontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B839425E-9D47-4CB7-B6BB-B32090A1DB75}|Frontend\\Frontend.csproj|solutionrelative:frontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCE0FC73-EC94-49E1-9D1E-AF34DE1A16E6}|QR Code Generator\\QR Code Generator.csproj|c:\\users\\defau\\source\\repos\\qrgenerator\\qr code generator\\controllers\\qrcodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCE0FC73-EC94-49E1-9D1E-AF34DE1A16E6}|QR Code Generator\\QR Code Generator.csproj|solutionrelative:qr code generator\\controllers\\qrcodecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\defau\\source\\repos\\QRGenerator\\Frontend\\Form1.cs",
+              "RelativeDocumentMoniker": "Frontend\\Form1.cs",
+              "ToolTip": "C:\\Users\\defau\\source\\repos\\QRGenerator\\Frontend\\Form1.cs",
+              "RelativeToolTip": "Frontend\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T09:10:06.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\defau\\source\\repos\\QRGenerator\\Frontend\\Form1.cs",
+              "RelativeDocumentMoniker": "Frontend\\Form1.cs",
+              "ToolTip": "C:\\Users\\defau\\source\\repos\\QRGenerator\\Frontend\\Form1.cs [Design]",
+              "RelativeToolTip": "Frontend\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T08:35:13.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\defau\\source\\repos\\QRGenerator\\Frontend\\Program.cs",
+              "RelativeDocumentMoniker": "Frontend\\Program.cs",
+              "ToolTip": "C:\\Users\\defau\\source\\repos\\QRGenerator\\Frontend\\Program.cs",
+              "RelativeToolTip": "Frontend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T08:14:18.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QRCodeController.cs",
+              "DocumentMoniker": "C:\\Users\\defau\\source\\repos\\QRGenerator\\QR Code Generator\\Controllers\\QRCodeController.cs",
+              "RelativeDocumentMoniker": "QR Code Generator\\Controllers\\QRCodeController.cs",
+              "ToolTip": "C:\\Users\\defau\\source\\repos\\QRGenerator\\QR Code Generator\\Controllers\\QRCodeController.cs",
+              "RelativeToolTip": "QR Code Generator\\Controllers\\QRCodeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T06:57:02.498Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

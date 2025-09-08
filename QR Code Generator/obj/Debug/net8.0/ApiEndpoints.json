@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "QR_Code_Generator.Controllers.QRCodeController",
+    "Method": "Generate",
+    "RelativePath": "api/QRCode/Generate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "QR_Code_Generator.Models.QRCodeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

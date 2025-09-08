@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "f8kpU5pIt/NPaZIkwtwHHPPWx3bA95alVIUUJdjkI+Q=",
+  "Source": "QR Code Generator",
+  "BasePath": "_content/QR Code Generator",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
