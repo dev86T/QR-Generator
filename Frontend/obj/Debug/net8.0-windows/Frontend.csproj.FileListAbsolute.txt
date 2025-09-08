@@ -1,0 +1,17 @@
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\bin\Debug\net8.0-windows\Frontend.exe
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\bin\Debug\net8.0-windows\Frontend.deps.json
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\bin\Debug\net8.0-windows\Frontend.runtimeconfig.json
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\bin\Debug\net8.0-windows\Frontend.dll
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\bin\Debug\net8.0-windows\Frontend.pdb
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\obj\Debug\net8.0-windows\Frontend.Form1.resources
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\obj\Debug\net8.0-windows\Frontend.csproj.GenerateResource.cache
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\obj\Debug\net8.0-windows\Frontend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\obj\Debug\net8.0-windows\Frontend.AssemblyInfoInputs.cache
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\obj\Debug\net8.0-windows\Frontend.AssemblyInfo.cs
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\obj\Debug\net8.0-windows\Frontend.csproj.CoreCompileInputs.cache
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\obj\Debug\net8.0-windows\Frontend.sourcelink.json
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\obj\Debug\net8.0-windows\Frontend.dll
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\obj\Debug\net8.0-windows\refint\Frontend.dll
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\obj\Debug\net8.0-windows\Frontend.pdb
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\obj\Debug\net8.0-windows\Frontend.genruntimeconfig.cache
+C:\Users\shajb\Source\Repos\QR-Generator\Frontend\obj\Debug\net8.0-windows\ref\Frontend.dll

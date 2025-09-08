@@ -35,7 +35,7 @@ namespace QR_Code_Generator.Controllers
                 using var qrGenerator = new QRCodeGenerator();
                 using var qrData = qrGenerator.CreateQrCode(request.QRString, QRCodeGenerator.ECCLevel.Q);
                 var qrCode = new BitmapByteQRCode(qrData);
-                byte[] qrCodeBytes = qrCode.GetGraphic(20);
+                byte[] qrCodeBytes = qrCode.GetGraphic(7);
 
                 return File(qrCodeBytes, "image/png");
             }

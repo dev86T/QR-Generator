@@ -35,3 +35,40 @@ C:\Users\defau\source\repos\QRGenerator\QR Code Generator\obj\Debug\net8.0\refin
 C:\Users\defau\source\repos\QRGenerator\QR Code Generator\obj\Debug\net8.0\QR Code Generator.pdb
 C:\Users\defau\source\repos\QRGenerator\QR Code Generator\obj\Debug\net8.0\QR Code Generator.genruntimeconfig.cache
 C:\Users\defau\source\repos\QRGenerator\QR Code Generator\obj\Debug\net8.0\ref\QR Code Generator.dll
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\bin\Debug\net8.0\appsettings.json
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\bin\Debug\net8.0\QR Code Generator.staticwebassets.endpoints.json
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\bin\Debug\net8.0\QR Code Generator.exe
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\bin\Debug\net8.0\QR Code Generator.deps.json
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\bin\Debug\net8.0\QR Code Generator.runtimeconfig.json
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\bin\Debug\net8.0\QR Code Generator.dll
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\bin\Debug\net8.0\QR Code Generator.pdb
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\bin\Debug\net8.0\QRCoder.dll
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\QR Code Generator.csproj.AssemblyReference.cache
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\QR Code Generator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\QR Code Generator.AssemblyInfoInputs.cache
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\QR Code Generator.AssemblyInfo.cs
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\QR Code Generator.csproj.CoreCompileInputs.cache
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\QR Code Generator.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\QR Code Generator.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\QR Code Generator.sourcelink.json
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\scopedcss\bundle\QR Code Generator.styles.css
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\QR Code .13F663A7.Up2Date
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\QR Code Generator.dll
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\refint\QR Code Generator.dll
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\QR Code Generator.pdb
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\QR Code Generator.genruntimeconfig.cache
+C:\Users\shajb\Source\Repos\QR-Generator\QR Code Generator\obj\Debug\net8.0\ref\QR Code Generator.dll

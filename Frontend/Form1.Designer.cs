@@ -39,35 +39,38 @@
             // 
             // URLTextBox
             // 
-            URLTextBox.Location = new Point(150, 143);
+            URLTextBox.Location = new Point(171, 191);
+            URLTextBox.Margin = new Padding(3, 4, 3, 4);
             URLTextBox.Name = "URLTextBox";
-            URLTextBox.Size = new Size(400, 23);
+            URLTextBox.Size = new Size(457, 27);
             URLTextBox.TabIndex = 0;
             // 
             // labelName
             // 
             labelName.AutoSize = true;
             labelName.Font = new Font("Arial", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 204);
-            labelName.Location = new Point(250, 74);
+            labelName.Location = new Point(200, 88);
             labelName.Name = "labelName";
-            labelName.Size = new Size(167, 24);
+            labelName.Size = new Size(474, 32);
             labelName.TabIndex = 1;
-            labelName.Text = "Input URL below:";
+            labelName.Text = "Input URL below (only https:// format):";
             // 
             // QRBox
             // 
-            QRBox.Location = new Point(510, 225);
+            QRBox.Location = new Point(600, 300);
+            QRBox.Margin = new Padding(3, 4, 3, 4);
             QRBox.Name = "QRBox";
-            QRBox.Size = new Size(200, 200);
+            QRBox.Size = new Size(229, 267);
             QRBox.TabIndex = 2;
             QRBox.TabStop = false;
             // 
             // generateButton
             // 
             generateButton.Font = new Font("Arial", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 204);
-            generateButton.Location = new Point(596, 125);
+            generateButton.Location = new Point(681, 167);
+            generateButton.Margin = new Padding(3, 4, 3, 4);
             generateButton.Name = "generateButton";
-            generateButton.Size = new Size(114, 53);
+            generateButton.Size = new Size(148, 70);
             generateButton.TabIndex = 3;
             generateButton.Text = "Generate";
             generateButton.UseVisualStyleBackColor = true;
@@ -76,9 +79,9 @@
             // 
             labelServerResponse.AutoSize = true;
             labelServerResponse.Font = new Font("Arial", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 204);
-            labelServerResponse.Location = new Point(150, 225);
+            labelServerResponse.Location = new Point(171, 300);
             labelServerResponse.Name = "labelServerResponse";
-            labelServerResponse.Size = new Size(172, 24);
+            labelServerResponse.Size = new Size(221, 32);
             labelServerResponse.TabIndex = 4;
             labelServerResponse.Text = "Server response:";
             // 
@@ -86,23 +89,24 @@
             // 
             labelServerOutput.AutoSize = true;
             labelServerOutput.Font = new Font("Arial", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 204);
-            labelServerOutput.Location = new Point(150, 294);
+            labelServerOutput.Location = new Point(171, 392);
             labelServerOutput.Name = "labelServerOutput";
-            labelServerOutput.Size = new Size(93, 24);
+            labelServerOutput.Size = new Size(121, 32);
             labelServerOutput.TabIndex = 5;
             labelServerOutput.Text = "OK/Error";
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(802, 494);
+            ClientSize = new Size(917, 659);
             Controls.Add(labelServerOutput);
             Controls.Add(labelServerResponse);
             Controls.Add(generateButton);
             Controls.Add(QRBox);
             Controls.Add(labelName);
             Controls.Add(URLTextBox);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "Form1";
             Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)QRBox).EndInit();
